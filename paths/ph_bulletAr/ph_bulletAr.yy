@@ -1,0 +1,18 @@
+{
+  "$GMPath":"",
+  "%Name":"ph_bulletAr",
+  "closed":false,
+  "kind":0,
+  "name":"ph_bulletAr",
+  "parent":{
+    "name":"BulletAr",
+    "path":"folders/Enemies/BulletAr.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":0.0,"y":0.0,},
+    {"speed":100.0,"x":0.0,"y":720.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

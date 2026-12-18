@@ -1,0 +1,18 @@
+{
+  "$GMPath":"",
+  "%Name":"ph_bulletIz",
+  "closed":false,
+  "kind":0,
+  "name":"ph_bulletIz",
+  "parent":{
+    "name":"BulletIz",
+    "path":"folders/Enemies/BulletIz.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":0.0,"y":0.0,},
+    {"speed":100.0,"x":1280.0,"y":0.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}
